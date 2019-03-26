@@ -58,7 +58,7 @@ points contained by the lowest level circles/spheres/hyperspheres.
 The idea is when a query is performed we use the tree to prune off paths
 that cannot contain points that are closer than the ones discovered so
 far. To achieve this we calculate the distance between the query point
-and the center of the current circle/sphere/hypersphere. When then 
+and the center of the current circle/sphere/hypersphere. We then 
 subtract the radius of the current circle/sphere/hypersphere to get the
 distance from the query point to the edge of the 
 circle/sphere/hypersphere. If the distance to the edge is further away 
@@ -66,7 +66,7 @@ than the farthest away point in the set of closest points discovered so
 far, than that circle/sphere/hypersphere cannot contain a point that 
 would be any closer than the ones discovered so far. If a 
 circle/sphere/hypersphere cannot contain a point any closer than the 
-ones discovered so far than we prune that path in the tree and continue
+ones discovered so far then we prune that path in the tree and continue
 the search.
 
 The efficiency of Ball Trees largely depends on the structure of the
